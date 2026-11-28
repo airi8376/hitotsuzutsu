@@ -1,0 +1,12 @@
+{
+  "name": "ひとつずつ",
+  "short_name": "ひとつずつ",
+  "description": "やることは いつも ひとつ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#fbf9f5",
+  "icons": [{ "src": "assets/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

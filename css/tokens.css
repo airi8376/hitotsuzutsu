@@ -1,0 +1,54 @@
+/* Figma「03_設計メモ」の変数をそのまま CSS カスタムプロパティにしたもの */
+:root {
+  --color-bg-canvas: #fbf9f5;
+  --color-bg-surface: #ffffff;
+  --color-bg-surface-muted: #f3efe7;
+  --color-bg-primary: #6e8f79;
+  --color-bg-primary-soft: #e4ede6;
+  --color-bg-now: #f7e8df;
+  --color-bg-info-soft: #e4ebf1;
+  --color-text-primary: #2e2a26;
+  --color-text-secondary: #5c554c;
+  --color-text-muted: #8a8277;
+  --color-text-accent: #4d6a56;
+  --color-text-on-primary: #ffffff;
+  --color-border-default: #e6e0d4;
+  --color-border-strong: #b4caba;
+  --color-border-now: #e9c7b3;
+  --color-state-now: #c68a68;
+  --color-state-later: #7294af;
+  --color-state-done: #6e8f79;
+
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  --font-sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+  --font-round: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+}
+
+/* 設定「ダークモード」。値を差し替えるだけで対応（設計メモの実装方針どおり） */
+:root[data-theme="dark"] {
+  --color-bg-canvas: #1f1c19;
+  --color-bg-surface: #2a2622;
+  --color-bg-surface-muted: #342f2a;
+  --color-bg-primary: #6e8f79;
+  --color-bg-primary-soft: #28372d;
+  --color-bg-now: #3a2d25;
+  --color-bg-info-soft: #27323c;
+  --color-text-primary: #efe9df;
+  --color-text-secondary: #cbc3b6;
+  --color-text-muted: #9d9588;
+  --color-text-accent: #a9c7b2;
+  --color-border-default: #3d3832;
+  --color-border-strong: #4f6656;
+  --color-border-now: #6b4a38;
+}
